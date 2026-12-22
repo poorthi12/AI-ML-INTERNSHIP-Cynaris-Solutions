@@ -1,9 +1,0 @@
-numpy
-pandas
-scikit-learn
-jupyter
-ipykernel
-langchain
-langchain-community
-chromadb
-sentence-transformers
