@@ -15,6 +15,8 @@ preprocessing, and professional software development workflows.
 - NumPy
 - Pandas
 - PyArrow
+- Matplotlib
+- Seaborn
 - VS Code
 - Python Notebooks (.ipynb)
 - Git and GitHub
@@ -245,6 +247,143 @@ correlation analysis.
 
 ---
 
+### Day 4 – Exploratory Data Analysis (EDA)
+
+**Status:** Completed
+
+#### Dataset
+
+- Dataset: customer_churn_cleaned.csv
+- Total records: 198
+- Source: Cleaned Customer Churn dataset from Day 3
+- Data types: Numerical and categorical features
+
+#### Topics Covered
+
+- Exploratory Data Analysis
+- Descriptive statistics
+- Dataset structure inspection
+- Missing value and duplicate detection
+- Numerical feature distributions
+- Categorical frequency analysis
+- Histograms
+- Bar charts
+- Correlation matrices
+- Correlation heatmaps
+- Data interpretation
+- EDA narrative documentation
+
+#### Practical Tasks
+
+##### 1. Dataset Inspection
+
+- Loaded the cleaned Customer Churn dataset using Pandas.
+- Inspected the dataset using head(), describe() and info().
+- Examined missing values using isnull().sum().
+- Checked duplicate records using duplicated().sum().
+- Identified numerical and categorical features.
+- Removed the unnecessary Unnamed: 0 column.
+- Documented key observations from the dataset.
+
+##### 2. Numerical Data Visualisation
+
+- Identified numerical columns in the dataset.
+- Generated histograms using Matplotlib and Seaborn.
+- Examined the distribution of numerical features.
+- Analysed customer age, monthly charges, tenure, support tickets,
+  monthly usage and satisfaction scores.
+
+##### 3. Categorical Data Visualisation
+
+- Identified categorical columns in the dataset.
+- Calculated category frequencies using value_counts().
+- Generated bar charts for the most frequent categories.
+- Examined customer demographics, cities, subscription plans,
+  contract types and payment methods.
+
+##### 4. Correlation Analysis
+
+- Generated a correlation matrix for numerical features.
+- Visualised correlations using a Seaborn heatmap.
+- Examined relationships between numerical features and customer churn.
+- Identified positive and negative correlations.
+- Investigated potentially misleading feature relationships.
+
+##### 5. EDA Narrative
+
+- Documented the dataset inspection results.
+- Summarised numerical and categorical distributions.
+- Interpreted correlation heatmap results.
+- Identified suspicious patterns and areas for improvement.
+- Prepared an EDA narrative describing the overall findings.
+
+#### Key Observations
+
+| Observation | Result |
+|-------------|--------|
+| Total customer records | 198 |
+| Missing values | 0 |
+| Minimum customer age | 18 years |
+| Maximum customer age | 69 years |
+| Average customer age | Approximately 44 years |
+| Highest customer count | Mumbai |
+| Support tickets and churn correlation | 0.23 |
+| Customer satisfaction and churn correlation | -0.22 |
+
+#### Analysis Findings
+
+- Mumbai recorded the highest customer count, followed by
+  Hyderabad and Chennai.
+- Support tickets showed a weak positive correlation with churn.
+- Customer satisfaction showed a weak negative correlation with churn.
+- Most numerical features exhibited weak linear relationships.
+- The unnecessary exported index column could introduce
+  misleading correlations.
+- Correlation alone does not establish a causal relationship.
+
+#### Files Created
+
+- `learning/week-01/day-04/eda_inspection.ipynb`
+- `learning/week-01/day-04/eda_visualization.ipynb`
+- `learning/week-01/day-04/eda_narrative.md`
+
+#### Learning Outcome
+
+Developed practical skills in exploratory data analysis,
+statistical interpretation, numerical and categorical data
+visualisation, correlation analysis and documentation using
+Pandas, Matplotlib and Seaborn.
+
+Gained a better understanding of customer behaviour and feature
+relationships to support further machine learning preprocessing.
+
+#### Future Improvements
+
+- Recheck duplicate records after removing the exported index column.
+- Apply appropriate encoding techniques to categorical features.
+- Explore feature scaling techniques.
+- Investigate nonlinear relationships between features.
+- Use relative dataset paths for repository portability.
+- Improve visualisations with meaningful labels and titles.
+
+---
+
+## Dependency Management
+
+Weekly Python dependencies are maintained in a consolidated
+requirements file.
+
+**Requirements file:** `requirements-week01.txt`
+
+Install the required dependencies using:
+
+```bash
+pip install -r requirements-week01.txt
+```
+
+This approach simplifies dependency management and avoids
+maintaining separate requirements files for each day.
+
 ## Git Workflow
 
 - Main branch: main
@@ -252,6 +391,7 @@ correlation analysis.
 - Minimum two descriptive practical commits per day.
 - Push completed practical tasks to GitHub.
 - Raise Pull Requests for code review.
+- Merge reviewed changes into the main branch.
 - Maintain daily learning documentation.
 
 ## Internship Progress
@@ -261,7 +401,7 @@ correlation analysis.
 | 1 | 1 | NumPy Fundamentals | Completed |
 | 1 | 2 | Pandas for Data Manipulation | Completed |
 | 1 | 3 | Data Loading, Cleaning & Inspection | Practical work completed |
-| 1 | 4 | Upcoming | Pending |
+| 1 | 4 | Exploratory Data Analysis (EDA) | Completed |
 | 1 | 5 | Upcoming | Pending |
 
 ## Author
