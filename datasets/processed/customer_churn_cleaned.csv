@@ -1,0 +1,199 @@
+,Age,Gender,City,Plan,Monthly_Charges,Tenure_Months,Support_Tickets,Last_Login_Days,Payment_Method,Contract_Type,Monthly_Usage_Hours,Satisfaction_Score,Churn,Signup_Day,Signup_Month,Signup_Year
+0,56,Female,Bengaluru,Premium,1012,57,8,58,Net Banking,Monthly,150,9,1,1,1,2023
+1,69,Other,Hyderabad,Premium,381,2,0,86,UPI,Quarterly,103,5,1,6,1,2023
+2,46,Male,Chennai,Basic,1467,15,7,95,UPI,Yearly,194,4,1,11,1,2023
+3,32,Female,Mumbai,Basic,2803,11,11,80,UPI,Yearly,166,10,1,16,1,2023
+4,60,Male,Bengaluru,Basic,2200,8,10,80,Debit Card,Quarterly,103,1,1,21,1,2023
+5,25,Male,Chennai,Premium,2347,26,11,13,Net Banking,Yearly,90,7,0,26,1,2023
+6,38,Other,Hyderabad,Basic,349,51,11,8,Credit Card,Monthly,174,3,1,31,1,2023
+7,56,Female,Mumbai,Premium,983,45,3,39,Debit Card,Yearly,122,6,0,5,2,2023
+8,36,Other,Bengaluru,Standard,1015,44,3,65,Credit Card,Monthly,143,5,0,10,2,2023
+9,40,Other,Pune,Premium,824,5,4,24,Credit Card,Quarterly,106,5,0,15,2,2023
+10,28,Female,Mumbai,Premium,747,6,7,72,Debit Card,Monthly,119,5,1,20,2,2023
+11,28,Male,Chennai,Standard,1179,26,4,21,Credit Card,Yearly,172,1,0,25,2,2023
+12,41,Male,Delhi,Basic,786,54,7,3,Net Banking,Yearly,49,1,1,2,3,2023
+13,53,Female,Chennai,Basic,2122,4,9,25,Credit Card,Yearly,104,3,1,7,3,2023
+14,57,Male,Mumbai,Basic,2380,19,0,57,Net Banking,Quarterly,61,10,0,12,3,2023
+15,41,Female,Mumbai,Premium,2441,20,11,28,Credit Card,Quarterly,195,5,0,17,3,2023
+16,20,Female,Pune,Basic,1873,33,9,97,Net Banking,Yearly,123,5,1,22,3,2023
+17,39,Other,Delhi,Premium,2500,20,8,86,UPI,Monthly,134,2,1,27,3,2023
+18,19,Female,Bengaluru,Basic,548,49,5,36,Credit Card,Quarterly,9,8,0,1,4,2023
+19,41,Other,Mumbai,Basic,972,12,2,74,Debit Card,Yearly,6,2,1,6,4,2023
+20,61,Male,Bengaluru,Premium,736,47,7,69,Debit Card,Yearly,73,9,1,11,4,2023
+21,47,Male,Hyderabad,Basic,2464,1,8,17,Credit Card,Quarterly,103,2,1,16,4,2023
+22,55,Male,Pune,Premium,1069,26,5,84,Credit Card,Quarterly,160,9,1,21,4,2023
+23,19,Male,Mumbai,Basic,566,14,10,41,UPI,Quarterly,41,7,0,26,4,2023
+24,38,Other,Mumbai,Basic,2283,38,6,99,Net Banking,Monthly,114,8,0,1,5,2023
+25,50,Male,Mumbai,Standard,1376,37,0,40,Credit Card,Monthly,8,2,0,6,5,2023
+26,29,Female,Bengaluru,Standard,534,11,4,37,Credit Card,Yearly,72,7,0,11,5,2023
+27,39,Female,Chennai,Premium,687,36,4,33,Debit Card,Quarterly,178,6,0,16,5,2023
+28,61,Female,Mumbai,Standard,1061,13,9,16,Credit Card,Monthly,92,4,1,21,5,2023
+29,42,Other,Pune,Premium,2147,43,3,36,UPI,Quarterly,62,7,0,26,5,2023
+30,66,Male,Pune,Standard,2747,3,5,24,UPI,Yearly,84,4,0,31,5,2023
+31,44,Male,Delhi,Basic,922,33,6,75,Debit Card,Monthly,62,2,1,5,6,2023
+32,59,Male,Chennai,Premium,1551,6,8,86,Net Banking,Monthly,111,10,1,10,6,2023
+33,45,Other,Mumbai,Premium,876,50,0,85,Debit Card,Monthly,127,7,0,15,6,2023
+34,33,Female,Bengaluru,Basic,2421,56,5,84,Debit Card,Yearly,7,8,0,20,6,2023
+35,32,Female,Hyderabad,Premium,733,10,6,26,Credit Card,Quarterly,84,2,1,25,6,2023
+36,64,Male,Chennai,Premium,2449,5,2,56,Debit Card,Monthly,132,5,1,30,6,2023
+37,68,Female,Chennai,Standard,1062,23,7,30,Debit Card,Yearly,134,1,1,5,7,2023
+38,61,Female,Chennai,Premium,1628,10,4,5,Credit Card,Quarterly,58,7,1,10,7,2023
+39,69,Other,Hyderabad,Basic,2444,44,8,90,Credit Card,Yearly,22,8,1,15,7,2023
+40,20,Other,Mumbai,Standard,1657,2,4,39,Net Banking,Quarterly,154,6,0,20,7,2023
+41,54,Other,Pune,Standard,2781,13,8,97,Credit Card,Yearly,127,5,0,25,7,2023
+42,68,Other,Mumbai,Basic,745,40,9,11,Credit Card,Quarterly,3,6,0,30,7,2023
+43,24,Male,Chennai,Basic,2316,2,3,52,Debit Card,Monthly,127,2,1,4,8,2023
+44,38,Other,Pune,Standard,1630,20,8,70,UPI,Quarterly,41,1,1,9,8,2023
+45,26,Female,Delhi,Premium,547,1,4,9,Credit Card,Yearly,188,7,0,14,8,2023
+46,56,Male,Chennai,Standard,464,37,9,44,UPI,Yearly,106,7,0,19,8,2023
+47,35,Female,Hyderabad,Basic,1657,9,8,16,Credit Card,Quarterly,14,10,0,24,8,2023
+48,21,Female,Mumbai,Standard,1318,17,2,25,Credit Card,Monthly,12,10,0,29,8,2023
+49,42,Female,Chennai,Basic,840,9,3,84,Net Banking,Monthly,87,2,1,3,9,2023
+50,44,Other,Mumbai,Standard,1057,11,8,91,Net Banking,Quarterly,12,2,1,8,9,2023
+51,67,Other,Pune,Premium,2427,15,9,61,Net Banking,Quarterly,141,1,1,13,9,2023
+52,26,Male,Delhi,Standard,2479,24,10,45,UPI,Yearly,25,10,0,18,9,2023
+53,43,Male,Bengaluru,Standard,1095,38,5,63,Debit Card,Monthly,45,8,0,23,9,2023
+54,19,Other,Delhi,Basic,436,55,1,1,Credit Card,Quarterly,122,8,1,28,9,2023
+55,37,Female,Chennai,Basic,2530,35,6,53,Credit Card,Monthly,147,1,1,3,10,2023
+56,45,Male,Mumbai,Basic,1652,30,1,64,Credit Card,Quarterly,55,8,0,8,10,2023
+57,64,Other,Mumbai,Standard,2174,31,10,50,UPI,Quarterly,100,9,1,13,10,2023
+58,24,Other,Hyderabad,Premium,367,49,1,52,Net Banking,Monthly,173,4,1,18,10,2023
+59,61,Other,Mumbai,Basic,2892,5,10,35,Debit Card,Quarterly,136,1,1,23,10,2023
+60,25,Female,Hyderabad,Basic,1847,44,0,25,UPI,Quarterly,119,1,0,28,10,2023
+61,64,Other,Pune,Standard,1772,50,10,28,Net Banking,Yearly,53,3,0,2,11,2023
+62,52,Other,Bengaluru,Basic,503,14,10,20,UPI,Quarterly,183,5,0,7,11,2023
+63,31,Other,Chennai,Premium,2472,53,11,10,Debit Card,Quarterly,32,5,0,12,11,2023
+64,34,Other,Hyderabad,Premium,341,56,10,39,Net Banking,Quarterly,51,9,1,17,11,2023
+65,53,Male,Bengaluru,Basic,2205,11,2,10,UPI,Yearly,44,10,1,22,11,2023
+66,67,Male,Mumbai,Basic,2457,9,5,35,Debit Card,Monthly,82,2,1,27,11,2023
+67,57,Other,Mumbai,Standard,1059,34,7,58,Credit Card,Yearly,198,2,1,2,12,2023
+68,21,Female,Bengaluru,Premium,2441,12,8,38,Debit Card,Yearly,146,6,0,7,12,2023
+69,19,Male,Mumbai,Premium,2293,35,6,98,Credit Card,Monthly,150,9,1,12,12,2023
+70,23,Other,Pune,Basic,2234,35,3,53,UPI,Yearly,102,1,0,17,12,2023
+71,59,Male,Pune,Standard,1198,1,5,97,Net Banking,Monthly,96,9,1,22,12,2023
+72,21,Male,Bengaluru,Premium,658,40,4,54,Net Banking,Yearly,56,9,1,27,12,2023
+73,46,Female,Hyderabad,Premium,2018,22,7,23,UPI,Monthly,105,9,0,1,1,2024
+74,35,Other,Hyderabad,Standard,579,29,0,21,Net Banking,Quarterly,59,5,0,6,1,2024
+75,43,Other,Bengaluru,Standard,2186,8,0,68,Net Banking,Yearly,131,9,1,11,1,2024
+76,61,Female,Hyderabad,Premium,965,11,10,55,Credit Card,Yearly,156,4,1,16,1,2024
+77,51,Female,Hyderabad,Premium,391,41,5,32,UPI,Yearly,35,2,0,21,1,2024
+78,27,Other,Pune,Standard,970,37,9,35,Credit Card,Yearly,189,6,1,26,1,2024
+79,53,Other,Hyderabad,Premium,2268,14,11,19,Credit Card,Quarterly,93,4,0,31,1,2024
+80,31,Female,Delhi,Basic,359,30,1,82,UPI,Yearly,182,6,0,5,2,2024
+81,44,Male,Chennai,Basic,2980,35,4,98,Credit Card,Quarterly,191,3,1,10,2,2024
+82,65,Male,Mumbai,Standard,824,21,0,80,Debit Card,Quarterly,97,6,0,15,2,2024
+83,32,Female,Delhi,Standard,1788,37,6,61,Debit Card,Quarterly,135,2,1,20,2,2024
+84,25,Male,Mumbai,Standard,902,5,0,97,UPI,Quarterly,76,2,1,25,2,2024
+85,31,Female,Pune,Basic,980,19,3,72,Debit Card,Monthly,49,9,0,1,3,2024
+86,40,Male,Bengaluru,Premium,2880,59,8,25,Credit Card,Monthly,94,7,1,6,3,2024
+87,57,Male,Hyderabad,Basic,1727,14,0,65,Debit Card,Yearly,159,3,1,11,3,2024
+88,38,Other,Pune,Premium,2991,26,3,72,Credit Card,Monthly,186,1,1,16,3,2024
+89,33,Other,Chennai,Basic,2579,4,5,72,Credit Card,Monthly,189,8,1,21,3,2024
+90,62,Male,Hyderabad,Premium,822,25,5,39,Debit Card,Yearly,24,6,0,26,3,2024
+91,35,Male,Bengaluru,Basic,2692,45,11,16,UPI,Yearly,148,7,0,31,3,2024
+92,64,Other,Pune,Standard,2892,42,7,0,Net Banking,Yearly,37,9,0,5,4,2024
+93,41,Other,Pune,Basic,2267,25,0,88,Debit Card,Monthly,4,5,1,10,4,2024
+94,43,Other,Pune,Premium,1400,18,6,60,Credit Card,Monthly,108,1,1,15,4,2024
+95,42,Female,Chennai,Basic,2052,40,0,42,Credit Card,Yearly,126,10,1,20,4,2024
+96,62,Male,Hyderabad,Basic,2135,8,6,41,Debit Card,Quarterly,20,7,1,25,4,2024
+97,58,Other,Chennai,Basic,2595,39,2,24,UPI,Yearly,188,5,0,30,4,2024
+98,46,Male,Mumbai,Standard,2393,40,10,38,UPI,Quarterly,152,3,0,5,5,2024
+99,32,Female,Mumbai,Basic,1443,14,7,34,Credit Card,Quarterly,50,9,0,10,5,2024
+100,62,Female,Hyderabad,Standard,2560,32,2,2,Credit Card,Yearly,177,1,1,15,5,2024
+101,18,Other,Chennai,Standard,2585,51,0,43,UPI,Yearly,179,1,0,20,5,2024
+102,42,Female,Bengaluru,Basic,1378,38,7,50,Net Banking,Yearly,96,1,1,25,5,2024
+103,24,Male,Pune,Basic,2696,33,2,93,Debit Card,Monthly,105,3,0,30,5,2024
+104,26,Other,Pune,Basic,405,23,1,97,Credit Card,Quarterly,164,6,1,4,6,2024
+105,41,Male,Hyderabad,Premium,346,15,0,11,Credit Card,Monthly,117,10,0,9,6,2024
+106,44,Male,Mumbai,Basic,635,33,2,18,UPI,Monthly,98,3,0,14,6,2024
+107,61,Female,Mumbai,Standard,1348,25,1,43,Debit Card,Yearly,66,8,0,19,6,2024
+108,25,Female,Pune,Basic,1579,17,1,58,UPI,Monthly,79,10,0,24,6,2024
+109,41,Female,Hyderabad,Premium,2354,33,5,48,Debit Card,Yearly,162,2,1,29,6,2024
+110,28,Female,Chennai,Basic,923,47,11,60,Debit Card,Quarterly,164,9,1,4,7,2024
+111,68,Female,Mumbai,Premium,2189,55,0,16,Debit Card,Yearly,6,3,0,9,7,2024
+112,34,Other,Chennai,Premium,1575,2,1,73,Credit Card,Monthly,39,5,0,14,7,2024
+113,25,Male,Mumbai,Basic,2014,14,5,56,Net Banking,Monthly,170,10,0,19,7,2024
+114,52,Male,Mumbai,Standard,601,53,2,54,UPI,Yearly,115,8,1,24,7,2024
+115,52,Male,Delhi,Premium,937,40,3,46,Net Banking,Yearly,186,2,1,29,7,2024
+116,50,Male,Mumbai,Basic,824,40,0,11,UPI,Monthly,125,6,0,3,8,2024
+117,22,Female,Bengaluru,Basic,1024,51,7,61,Debit Card,Quarterly,12,5,0,8,8,2024
+118,59,Male,Hyderabad,Standard,824,39,6,79,Credit Card,Quarterly,131,10,0,13,8,2024
+119,56,Other,Hyderabad,Premium,772,51,6,87,Net Banking,Yearly,18,9,0,18,8,2024
+120,58,Other,Chennai,Premium,326,6,2,82,Credit Card,Quarterly,40,5,0,23,8,2024
+121,45,Male,Mumbai,Basic,2424,6,9,7,UPI,Monthly,21,2,1,28,8,2024
+122,44,Male,Bengaluru,Basic,663,3,9,94,Credit Card,Yearly,143,5,1,2,9,2024
+123,26,Other,Chennai,Standard,824,7,2,20,Credit Card,Monthly,99,4,1,7,9,2024
+124,25,Other,Delhi,Standard,1634,51,1,80,Net Banking,Monthly,26,7,0,12,9,2024
+125,29,Female,Chennai,Premium,1181,8,11,86,Debit Card,Quarterly,8,5,1,17,9,2024
+126,51,Other,Chennai,Premium,1329,42,0,79,Credit Card,Yearly,100,2,1,22,9,2024
+127,50,Female,Mumbai,Basic,1325,52,6,69,Debit Card,Yearly,87,5,0,27,9,2024
+128,65,Female,Delhi,Premium,1945,15,6,71,UPI,Quarterly,42,7,0,2,10,2024
+129,40,Female,Chennai,Standard,1217,47,11,24,Credit Card,Monthly,172,7,1,7,10,2024
+130,41,Female,Mumbai,Standard,2709,29,1,81,Net Banking,Monthly,14,5,0,12,10,2024
+131,54,Female,Bengaluru,Basic,2073,33,6,88,UPI,Monthly,78,9,1,17,10,2024
+132,52,Male,Hyderabad,Standard,1830,52,7,11,UPI,Monthly,2,4,1,22,10,2024
+133,61,Other,Delhi,Standard,2205,30,0,14,Net Banking,Yearly,119,3,0,27,10,2024
+134,57,Female,Delhi,Standard,1514,39,8,58,Credit Card,Yearly,37,4,1,1,11,2024
+135,39,Other,Hyderabad,Standard,1953,27,6,25,Credit Card,Quarterly,69,5,0,6,11,2024
+136,44,Other,Chennai,Basic,783,36,2,25,Credit Card,Quarterly,166,6,0,11,11,2024
+137,52,Female,Delhi,Basic,2374,29,7,46,Credit Card,Yearly,41,3,1,16,11,2024
+138,18,Male,Bengaluru,Premium,1012,38,6,31,Debit Card,Yearly,62,2,0,21,11,2024
+139,52,Female,Bengaluru,Standard,1361,57,10,9,Net Banking,Monthly,60,4,1,26,11,2024
+140,54,Male,Mumbai,Premium,2275,33,7,15,Debit Card,Monthly,125,5,0,1,12,2024
+141,64,Other,Delhi,Basic,1595,37,5,70,Credit Card,Quarterly,111,4,1,6,12,2024
+142,31,Male,Chennai,Basic,1553,27,8,16,UPI,Yearly,14,3,1,11,12,2024
+143,20,Male,Hyderabad,Basic,824,55,4,22,Net Banking,Quarterly,84,8,0,16,12,2024
+144,18,Male,Hyderabad,Basic,424,33,2,25,Credit Card,Yearly,130,10,0,21,12,2024
+145,22,Other,Chennai,Basic,835,4,2,84,Credit Card,Monthly,70,4,1,26,12,2024
+146,43,Other,Pune,Basic,2491,22,0,85,UPI,Quarterly,145,2,0,31,12,2024
+147,31,Male,Mumbai,Basic,2371,2,11,6,UPI,Quarterly,123,2,1,5,1,2025
+148,56,Male,Hyderabad,Standard,1902,10,7,13,Debit Card,Yearly,89,1,1,10,1,2025
+149,44,Female,Delhi,Premium,365,5,1,78,Net Banking,Monthly,28,4,0,15,1,2025
+150,26,Male,Mumbai,Basic,531,59,2,6,Net Banking,Quarterly,66,10,0,20,1,2025
+151,32,Female,Delhi,Standard,2455,10,7,8,UPI,Monthly,163,9,1,25,1,2025
+152,32,Male,Bengaluru,Standard,1468,33,7,47,Debit Card,Quarterly,5,7,1,30,1,2025
+153,43,Female,Mumbai,Premium,2457,54,10,71,Net Banking,Monthly,193,10,1,4,2,2025
+154,59,Other,Hyderabad,Basic,2574,38,3,58,UPI,Yearly,168,7,0,9,2,2025
+155,30,Male,Mumbai,Premium,409,13,3,86,Credit Card,Quarterly,184,7,0,14,2,2025
+156,68,Male,Mumbai,Basic,1792,31,4,92,Net Banking,Quarterly,164,8,0,19,2,2025
+157,49,Male,Mumbai,Standard,2380,47,5,81,Debit Card,Monthly,45,1,1,24,2,2025
+158,56,Male,Pune,Standard,921,36,4,94,Debit Card,Monthly,151,10,1,1,3,2025
+159,66,Female,Mumbai,Standard,2941,45,6,93,Debit Card,Quarterly,47,10,1,6,3,2025
+160,69,Male,Delhi,Standard,2771,24,1,38,Credit Card,Yearly,31,8,0,11,3,2025
+161,49,Other,Bengaluru,Premium,2959,52,6,98,Net Banking,Monthly,139,4,1,16,3,2025
+162,21,Other,Chennai,Basic,1840,56,9,17,Credit Card,Monthly,10,4,1,21,3,2025
+163,47,Male,Mumbai,Basic,1604,15,6,58,Credit Card,Monthly,195,4,1,26,3,2025
+164,54,Other,Hyderabad,Premium,2060,29,0,16,Net Banking,Quarterly,118,6,0,31,3,2025
+165,40,Male,Mumbai,Basic,2274,8,6,13,Credit Card,Quarterly,14,7,0,5,4,2025
+166,56,Male,Hyderabad,Standard,2661,5,4,30,Credit Card,Quarterly,80,6,1,10,4,2025
+167,44,Other,Delhi,Basic,1175,29,2,23,Credit Card,Quarterly,93,1,0,15,4,2025
+168,32,Male,Hyderabad,Standard,2288,47,2,98,Debit Card,Yearly,10,8,0,20,4,2025
+169,60,Other,Chennai,Premium,1611,4,3,59,Net Banking,Yearly,76,10,1,25,4,2025
+170,46,Female,Bengaluru,Basic,1759,12,11,44,Credit Card,Quarterly,94,7,0,30,4,2025
+171,53,Male,Hyderabad,Premium,2623,45,1,97,Net Banking,Yearly,105,6,1,5,5,2025
+172,30,Female,Hyderabad,Basic,2032,2,1,2,Debit Card,Monthly,1,6,1,10,5,2025
+173,49,Other,Bengaluru,Standard,1904,27,0,36,Credit Card,Monthly,133,5,0,15,5,2025
+174,24,Female,Chennai,Premium,1825,31,4,42,UPI,Monthly,20,6,0,20,5,2025
+175,68,Female,Mumbai,Basic,2970,51,3,39,Debit Card,Quarterly,8,9,0,25,5,2025
+176,39,Other,Hyderabad,Standard,2862,51,10,89,UPI,Monthly,171,10,1,30,5,2025
+177,45,Female,Bengaluru,Premium,2696,36,9,54,Net Banking,Yearly,1,9,1,4,6,2025
+178,19,Female,Delhi,Premium,1929,36,1,86,Net Banking,Quarterly,57,10,0,9,6,2025
+179,59,Other,Bengaluru,Basic,1459,26,2,38,Debit Card,Yearly,64,8,0,14,6,2025
+180,62,Female,Delhi,Basic,1057,43,6,14,Net Banking,Monthly,118,10,0,19,6,2025
+181,23,Other,Chennai,Basic,541,27,6,3,UPI,Monthly,28,9,0,24,6,2025
+182,45,Female,Mumbai,Standard,2889,5,11,92,Credit Card,Monthly,121,10,1,29,6,2025
+183,45,Other,Bengaluru,Basic,1362,20,3,85,Credit Card,Quarterly,107,8,0,4,7,2025
+184,61,Other,Pune,Premium,527,11,4,24,Credit Card,Yearly,165,8,0,9,7,2025
+185,61,Female,Hyderabad,Premium,2894,10,4,12,Debit Card,Quarterly,175,1,0,14,7,2025
+186,37,Female,Chennai,Basic,1218,40,5,81,Net Banking,Quarterly,165,10,1,19,7,2025
+187,47,Female,Bengaluru,Basic,1545,38,8,32,UPI,Monthly,49,5,1,24,7,2025
+188,28,Male,Hyderabad,Premium,304,6,1,15,Net Banking,Quarterly,120,5,1,29,7,2025
+189,45,Male,Bengaluru,Standard,766,8,4,41,Net Banking,Quarterly,44,2,1,3,8,2025
+190,42,Male,Delhi,Basic,2054,23,11,65,Net Banking,Monthly,56,8,1,8,8,2025
+191,56,Other,Bengaluru,Basic,373,47,2,54,Credit Card,Quarterly,156,3,1,13,8,2025
+192,50,Female,Pune,Premium,302,26,3,98,UPI,Monthly,111,4,0,18,8,2025
+193,44,Other,Bengaluru,Basic,2169,46,9,41,UPI,Monthly,134,7,0,23,8,2025
+194,44,Male,Bengaluru,Standard,944,43,5,33,Net Banking,Monthly,108,10,0,28,8,2025
+195,69,Female,Pune,Premium,416,12,11,29,Credit Card,Monthly,189,9,0,2,9,2025
+196,30,Other,Chennai,Basic,1928,26,7,12,Credit Card,Quarterly,148,2,1,7,9,2025
+197,58,Female,Bengaluru,Premium,2850,13,0,12,UPI,Monthly,114,3,1,12,9,2025
