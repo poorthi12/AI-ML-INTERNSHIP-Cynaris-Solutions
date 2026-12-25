@@ -8,3 +8,6 @@ langchain-community
 chromadb
 sentence-transformers
 pyarrow
+matplotlib
+seaborn
+os
