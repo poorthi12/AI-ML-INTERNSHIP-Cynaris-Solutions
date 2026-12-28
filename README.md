@@ -7,7 +7,7 @@ This repository documents my daily learning, practical implementations and progr
 ## Technologies Used
 
 - **Language:** Python
-- **Libraries:** NumPy, Pandas, PyArrow, Matplotlib, Seaborn
+- **Libraries:** NumPy, Pandas, PyArrow, Matplotlib, Seaborn, Scikit-learn
 - **Development Tools:** VS Code, Python Notebooks (.ipynb)
 - **Version Control:** Git and GitHub
 - **Environment:** Python Virtual Environment
@@ -90,6 +90,33 @@ This repository documents my daily learning, practical implementations and progr
 - Spam messages contain approximately 138 characters on average, compared to 71 characters in ham messages.
 - Message length and word count could be useful features for spam classification.
 
+## Week 2 – Machine Learning Fundamentals
+
+### Day 1 – Feature Engineering & Encoding
+
+**Dataset:** Cleaned Customer Churn
+
+- Implemented LabelEncoder, OneHotEncoder and OrdinalEncoder.
+- Compared categorical encoding techniques and their trade-offs.
+- Applied StandardScaler, MinMaxScaler and RobustScaler.
+- Visualised feature distributions before and after scaling.
+- Implemented SelectKBest using ANOVA F-scores to identify the top five features.
+- Analysed the relevance of selected features to customer churn.
+
+**Feature Selection Summary:**
+
+| Metric | Before | After |
+|---|---:|---:|
+| Records | 198 | 198 |
+| Input features | 26 | 5 |
+| Total columns | 27 | 6 |
+
+**Key Findings:**
+
+- Scaling changed feature ranges while preserving distribution shapes.
+- Support tickets and customer satisfaction achieved the highest feature selection scores.
+- Feature selection reduced dimensionality by 80.77% while retaining all customer records.
+
 ## Internship Progress
 
 | Week | Day | Topic | Status |
@@ -98,7 +125,8 @@ This repository documents my daily learning, practical implementations and progr
 | 1 | 2 | Pandas Data Manipulation | Completed |
 | 1 | 3 | Data Loading and Cleaning | Completed |
 | 1 | 4 | Exploratory Data Analysis | Completed |
-| 1 | 5 | Data Visualisation | Practical work completed |
+| 1 | 5 | Data Visualisation | Completed |
+| 2 | 1 | Feature Engineering & Encoding | Practical work completed |
 
 ## Dependency Installation
 
@@ -106,12 +134,14 @@ Install the required Python libraries:
 
 ```bash
 pip install -r requirements-week01.txt
+pip install -r requirements-week02.txt
 ```
 
 ## Git Workflow
 
 - Main branch: `main`
-- Weekly feature branch: `feat/aiml-W1-poorna`
+- Week 1 feature branch: `feat/aiml-W1-poorna`
+- Week 2 feature branch: `feat/aiml-W2-poorna`
 - Minimum two descriptive commits per day.
 - Push practical implementations and raise pull requests.
 - Maintain daily learning documentation.
