@@ -2,275 +2,122 @@
 
 ## Overview
 
-This repository documents my daily learning, hands-on practical tasks,
-and progress during my AI/ML internship at Cynaris Solutions.
-
-The objective of this internship is to develop practical skills in
-Artificial Intelligence, Machine Learning, data analysis, data
-preprocessing, and professional software development workflows.
+This repository documents my daily learning, practical implementations and progress during my AI/ML internship at Cynaris Solutions, focusing on data analysis, machine learning and professional development workflows.
 
 ## Technologies Used
 
-- Python
-- NumPy
-- Pandas
-- PyArrow
-- VS Code
-- Python Notebooks (.ipynb)
-- Git and GitHub
-- Python Virtual Environment
+- **Language:** Python
+- **Libraries:** NumPy, Pandas, PyArrow, Matplotlib, Seaborn
+- **Development Tools:** VS Code, Python Notebooks (.ipynb)
+- **Version Control:** Git and GitHub
+- **Environment:** Python Virtual Environment
 
 ## Week 1 – AI/ML Fundamentals
 
 ### Day 1 – NumPy Fundamentals
 
-**Status:** Completed
-
-#### Topics Covered
-
-- Introduction to NumPy
-- Creation of 1D, 2D and 3D arrays
-- Array dimensions and shapes
-- Array indexing and slicing
-- Broadcasting
-- Vectorised operations
-- Matrix multiplication
-- Statistical operations
-
-#### Practical Tasks
-
-- Created multidimensional NumPy arrays.
-- Verified array dimensions and shapes.
-- Performed arithmetic operations without Python loops.
-- Implemented broadcasting and matrix multiplication.
-- Loaded the Iris dataset.
-- Calculated mean, standard deviation and correlation.
-
-#### Learning Outcome
-
-Developed an understanding of numerical computing, multidimensional
-arrays and efficient mathematical operations using NumPy.
-
----
+- Created and manipulated 1D, 2D and 3D arrays.
+- Implemented indexing, slicing, broadcasting and vectorised operations.
+- Performed matrix multiplication and statistical analysis.
+- Calculated mean, standard deviation and correlation using the Iris dataset.
 
 ### Day 2 – Pandas for Data Manipulation
 
-**Status:** Completed
-
-#### Topics Covered
-
-- Pandas DataFrames
-- CSV data loading
-- Dataset exploration
-- Filtering
-- GroupBy and aggregation
-- Merge operations
-- Pivot tables
-- Data cleaning
-- CSV and Parquet file formats
-
-#### Practical Tasks
-
-- Loaded a real Indian Census dataset.
-- Inspected dataset shape, data types and first 10 records.
-- Performed filtering, groupby, merge and pivot table operations.
-- Checked missing values and duplicate records.
-- Standardised column names and text values.
-- Exported the cleaned dataset to CSV and Parquet.
-- Compared file sizes and calculated storage reduction.
-
-#### Learning Outcome
-
-Developed practical skills in data exploration, manipulation,
-cleaning and efficient data storage using Pandas.
-
----
+- Loaded and explored an Indian Census dataset.
+- Implemented filtering, groupby, merge and pivot table operations.
+- Performed data cleaning and standardisation.
+- Exported datasets to CSV and Parquet formats and compared file sizes.
 
 ### Day 3 – Data Loading, Cleaning & Inspection
 
-**Status:** Practical work completed
+**Dataset:** Customer Churn
 
-#### Dataset
+- Performed dataset inspection and descriptive analysis.
+- Removed duplicate records and handled missing values.
+- Standardised categorical values and converted data types.
+- Implemented date feature extraction.
+- Detected and treated outliers using statistical techniques.
+- Performed correlation analysis and exported the cleaned dataset.
 
-- Dataset: Customer_Churn_200.csv
-- Initial dataset: 200 rows and 15 columns
-- Processed dataset: 198 rows and 16 columns
+| Metric | Before | After |
+|---|---:|---:|
+| Records | 200 | 198 |
+| Columns | 15 | 16 |
+| Missing values | 30 | 0 |
+| Duplicate records | 2 | 0 |
 
-#### Topics Covered
+### Day 4 – Exploratory Data Analysis (EDA)
 
-- Dataset loading and inspection
-- Descriptive statistics
-- Missing value detection
-- Duplicate record removal
-- Mean and mode imputation
-- Categorical data standardisation
-- Data type conversion
-- Date feature extraction
-- Feature removal
-- Outlier detection using IQR
-- Outlier treatment
-- Correlation analysis
-- Data quality validation
+**Dataset:** Cleaned Customer Churn
 
-#### Practical Tasks
+- Performed numerical and categorical data analysis.
+- Generated histograms, bar charts and correlation heatmaps.
+- Examined relationships between customer features and churn.
+- Documented key observations and an EDA narrative.
 
-##### 1. Data Loading and Inspection
+**Key Findings:**
 
-- Loaded the customer churn dataset using Pandas.
-- Created a copy to preserve the original dataset.
-- Inspected the dataset using head(), tail(), info(),
-  describe() and dtypes.
-- Analysed categorical values using unique() and value_counts().
-- Examined numerical features using descriptive statistics.
+- Average customer age was approximately 44 years.
+- Mumbai had the highest customer count.
+- Support tickets showed a weak positive correlation with churn (0.23).
+- Customer satisfaction showed a weak negative correlation with churn (-0.22).
 
-##### 2. Duplicate Handling
+### Day 5 – Data Visualisation: Matplotlib & Seaborn
 
-- Identified 2 duplicate records.
-- Removed duplicate rows using drop_duplicates().
-- Reduced the dataset from 200 to 198 records.
+**Dataset:** SMS Spam Classification
 
-##### 3. Missing Value Handling
+- Removed unnecessary columns and duplicate records.
+- Extracted character count, word count and estimated sentence count.
+- Created Matplotlib bar charts, pie charts, histograms, scatter plots and subplots.
+- Implemented Seaborn count plots, box plots, violin plots, KDE plots, pair plots and correlation heatmaps.
+- Analysed class imbalance and message distribution patterns.
+- Exported the cleaned dataset and documented visualisation findings.
 
-Identified 30 missing values across five columns.
+**Dataset Summary:**
 
-| Feature | Missing Values | Imputation Method |
-|---------|---------------:|-------------------|
-| Age | 5 | Mean |
-| City | 8 | Mode |
-| Monthly_Charges | 4 | Mode |
-| Payment_Method | 8 | Mode |
-| Satisfaction_Score | 5 | Mean |
-| Total | 30 | |
+| Metric | Value |
+|---|---:|
+| Original records | 5,572 |
+| Duplicate records removed | 403 |
+| Cleaned records | 5,169 |
+| Ham messages | 4,516 |
+| Spam messages | 653 |
 
-Successfully handled all identified missing values using fillna().
+**Key Findings:**
 
-##### 4. Categorical Data Standardisation
-
-- Removed unnecessary whitespace from categorical values.
-- Standardised Bangalore and bangalore to Bengaluru.
-- Standardised male to Male.
-- Standardised upi to UPI.
-- Standardised basic to Basic.
-- Verified categorical consistency using value_counts().
-
-##### 5. Feature Engineering and Data Type Conversion
-
-- Removed the Customer_ID column.
-- Extracted date components from Signup_Date:
-  - Signup_Day
-  - Signup_Month
-  - Signup_Year
-- Converted extracted date features into integer data types.
-- Removed the original Signup_Date column.
-- Converted Age, Monthly_Charges and Satisfaction_Score
-  into integer data types.
-
-##### 6. Outlier Detection Using IQR
-
-Calculated the first quartile (Q1), third quartile (Q3),
-Interquartile Range (IQR), lower bound and upper bound.
-
-Formula:
-
-    IQR = Q3 - Q1
-    Lower Bound = Q1 - 1.5 * IQR
-    Upper Bound = Q3 + 1.5 * IQR
-
-Applied outlier detection to the following numerical features:
-
-- Age
-- Monthly_Charges
-- Tenure_Months
-- Support_Tickets
-- Last_Login_Days
-- Monthly_Usage_Hours
-- Satisfaction_Score
-
-##### 7. Outlier Treatment
-
-Identified the following extreme values:
-
-| Feature | Extreme Value | Treatment |
-|---------|--------------:|-----------|
-| Age | 150 | Mean replacement |
-| Monthly_Charges | 50000 | Mean replacement |
-| Monthly_Usage_Hours | 1000 | Mean replacement |
-
-- Replaced age values greater than 100.
-- Replaced monthly charges greater than 3000.
-- Replaced monthly usage hours greater than 200.
-- Repeated IQR analysis after outlier treatment.
-- Observed zero remaining IQR outliers across the seven
-  selected numerical features.
-
-##### 8. Correlation Analysis
-
-- Generated a correlation matrix using corr(numeric_only=True).
-- Examined relationships between numerical features.
-- Explored correlations with the customer churn target variable.
-
-##### 9. Data Quality Inspection
-
-- Inspected the processed dataset using info().
-- Verified that all 198 records contained non-null values.
-- Inspected the first and last records.
-- Rechecked numerical features after outlier treatment.
-
-#### Data Cleaning Results
-
-| Metric | Before Cleaning | After Cleaning |
-|--------|----------------:|---------------:|
-| Total Records | 200 | 198 |
-| Total Columns | 15 | 16 |
-| Missing Values | 30 | 0 |
-| Duplicate Records | 2 | Removed |
-| Detected IQR Outliers | 3 | 0 |
-
-#### Learning Outcome
-
-Developed practical skills in preparing datasets for machine
-learning through data inspection, missing value imputation,
-duplicate removal, categorical standardisation, feature engineering,
-data type conversion, statistical outlier treatment and
-correlation analysis.
-
-#### Future Improvements
-
-- Add automated assertion-based data quality tests.
-- Assign the reset_index() result back to the DataFrame.
-- Use relative dataset paths for repository portability.
-- Evaluate median-based outlier replacement.
-- Calculate replacement statistics without extreme values.
-- Add detailed comments explaining each cleaning decision.
-
----
-
-## Git Workflow
-
-- Main branch: main
-- Weekly feature branch: feat/aiml-W1-poorna
-- Minimum two descriptive practical commits per day.
-- Push completed practical tasks to GitHub.
-- Raise Pull Requests for code review.
-- Maintain daily learning documentation.
+- Ham messages represent 87.37% of the cleaned dataset.
+- Spam messages represent 12.63% of the cleaned dataset.
+- Spam messages contain approximately 138 characters on average, compared to 71 characters in ham messages.
+- Message length and word count could be useful features for spam classification.
 
 ## Internship Progress
 
 | Week | Day | Topic | Status |
-|------|-----|-------|--------|
+|---|---|---|---|
 | 1 | 1 | NumPy Fundamentals | Completed |
-| 1 | 2 | Pandas for Data Manipulation | Completed |
-| 1 | 3 | Data Loading, Cleaning & Inspection | Practical work completed |
-| 1 | 4 | Upcoming | Pending |
-| 1 | 5 | Upcoming | Pending |
+| 1 | 2 | Pandas Data Manipulation | Completed |
+| 1 | 3 | Data Loading and Cleaning | Completed |
+| 1 | 4 | Exploratory Data Analysis | Completed |
+| 1 | 5 | Data Visualisation | Practical work completed |
+
+## Dependency Installation
+
+Install the required Python libraries:
+
+```bash
+pip install -r requirements-week01.txt
+```
+
+## Git Workflow
+
+- Main branch: `main`
+- Weekly feature branch: `feat/aiml-W1-poorna`
+- Minimum two descriptive commits per day.
+- Push practical implementations and raise pull requests.
+- Maintain daily learning documentation.
 
 ## Author
 
 **Poorna Dinesh H D**
 
 AI/ML Intern – Cynaris Solutions
-
-## Note
-
-This repository will be continuously updated with daily learning,
-practical implementations, datasets and internship progress.
