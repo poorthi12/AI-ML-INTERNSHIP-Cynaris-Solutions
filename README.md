@@ -117,6 +117,33 @@ This repository documents my daily learning, practical implementations and progr
 - Support tickets and customer satisfaction achieved the highest feature selection scores.
 - Feature selection reduced dimensionality by 80.77% while retaining all customer records.
 
+### Day 2 – Feature Scaling & Selection
+
+**Dataset:** Penguins
+
+- Performed dataset inspection and missing value imputation.
+- Implemented LabelEncoder, OneHotEncoder and OrdinalEncoder.
+- Compared categorical encoding techniques and their trade-offs.
+- Applied StandardScaler, MinMaxScaler and RobustScaler.
+- Visualised feature distributions before and after scaling.
+- Implemented SelectKBest and documented the relevance of the top five features.
+- Exported cleaned, encoded and selected feature datasets.
+
+**Feature Selection Summary:**
+
+| Metric | Before | After |
+|---|---:|---:|
+| Records | 344 | 344 |
+| Input features | 9 | 5 |
+| Total columns | 10 | 6 |
+
+**Key Findings:**
+
+- Median and mode imputation handled numerical and categorical missing values.
+- Scaling changed feature ranges while preserving distribution shapes.
+- SelectKBest identified the five highest-scoring features for penguin species classification.
+- Feature selection reduced dimensionality by 44.44% while retaining all records.
+
 ## Internship Progress
 
 | Week | Day | Topic | Status |
@@ -127,6 +154,7 @@ This repository documents my daily learning, practical implementations and progr
 | 1 | 4 | Exploratory Data Analysis | Completed |
 | 1 | 5 | Data Visualisation | Completed |
 | 2 | 1 | Feature Engineering & Encoding | Practical work completed |
+| 2 | 2 | Feature Scaling & Selection | Completed |
 
 ## Dependency Installation
 
