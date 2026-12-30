@@ -144,6 +144,25 @@ This repository documents my daily learning, practical implementations and progr
 - SelectKBest identified the five highest-scoring features for penguin species classification.
 - Feature selection reduced dimensionality by 44.44% while retaining all records.
 
+### Day 3 – Handling Imbalanced Data — SMOTE
+
+**Dataset:** SMS Spam
+
+- Analysed class imbalance using count plots and pie charts.
+- Implemented stratified train-test splitting and feature scaling.
+- Applied Random Oversampling, Random Undersampling and SMOTE.
+- Compared class distributions before and after resampling.
+- Trained Logistic Regression models before and after SMOTE.
+- Compared model performance using evaluation metrics and confusion matrices.
+- Validated and exported balanced datasets and evaluation results.
+
+**Key Findings:**
+
+- The original dataset contained a significant class imbalance.
+- SMOTE balanced the training dataset by generating synthetic minority class samples.
+- Resampling was applied only to training data to prevent data leakage.
+- Accuracy alone is insufficient for evaluating imbalanced datasets.
+
 ## Internship Progress
 
 | Week | Day | Topic | Status |
@@ -155,6 +174,7 @@ This repository documents my daily learning, practical implementations and progr
 | 1 | 5 | Data Visualisation | Completed |
 | 2 | 1 | Feature Engineering & Encoding | Practical work completed |
 | 2 | 2 | Feature Scaling & Selection | Completed |
+| 2 | 3 | Handling Imbalanced Data — SMOTE | Completed |
 
 ## Dependency Installation
 
