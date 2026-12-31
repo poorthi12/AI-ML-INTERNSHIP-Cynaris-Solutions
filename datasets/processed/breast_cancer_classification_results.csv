@@ -1,0 +1,5 @@
+Metric,Count
+Correctly Classified Malignant,41
+Incorrectly Classified Malignant,1
+Incorrectly Classified Benign,1
+Correctly Classified Benign,71
