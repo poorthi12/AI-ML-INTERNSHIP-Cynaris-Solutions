@@ -195,6 +195,38 @@ This repository documents my daily learning, practical implementations and progr
 - The independent testing dataset was reserved for final model evaluation.
 
 
+### Day 5 – End-to-End Preprocessing Pipeline
+
+**Dataset:** Titanic
+
+- Performed EDA, missing value analysis and feature engineering.
+- Implemented stratified train-test splitting.
+- Applied SimpleImputer, OneHotEncoder and StandardScaler.
+- Built an automated preprocessing pipeline using ColumnTransformer and Pipeline.
+- Implemented SelectKBest and exported ML-ready datasets.
+- Compared Logistic Regression with and without SMOTE.
+- Applied five-fold cross-validation and evaluated model performance.
+- Saved the reusable pipeline using Joblib and implemented validation tests.
+
+**Dataset Summary:**
+
+| Metric | Value |
+|---|---:|
+| Total Records | 891 |
+| Original Columns | 15 |
+| Training Records | 712 |
+| Testing Records | 179 |
+| Preprocessed Features | 10 |
+| Selected Features | 5 |
+| Feature Reduction | 50% |
+
+**Key Findings:**
+
+- Automated preprocessing reduced repetitive manual operations.
+- Training-only preprocessing prevented data leakage.
+- Feature selection reduced the number of preprocessed features by 50%.
+- The saved pipeline supports predictions on new passenger data.
+
 ## Internship Progress
 
 | Week | Day | Topic | Status |
@@ -208,6 +240,7 @@ This repository documents my daily learning, practical implementations and progr
 | 2 | 2 | Feature Scaling & Selection | Completed |
 | 2 | 3 | Handling Imbalanced Data — SMOTE | Completed |
 | 2 | 4 | Train/Test Split & Cross-Validation | Completed |
+| 2 | 5 | End-to-End Preprocessing Pipeline | Completed |
 
 ## Dependency Installation
 
