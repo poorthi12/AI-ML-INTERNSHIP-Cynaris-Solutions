@@ -163,6 +163,70 @@ This repository documents my daily learning, practical implementations and progr
 - Resampling was applied only to training data to prevent data leakage.
 - Accuracy alone is insufficient for evaluating imbalanced datasets.
 
+### Day 4 – Train/Test Split & Cross-Validation
+
+**Dataset:** Breast Cancer Wisconsin
+
+- Implemented 70:30, 80:20 and 90:10 train-test splitting.
+- Compared random and stratified splitting techniques.
+- Implemented KFold and StratifiedKFold cross-validation.
+- Compared 3-fold, 5-fold and 10-fold cross-validation.
+- Built a StandardScaler and Logistic Regression pipeline.
+- Compared training, validation and testing performance.
+- Evaluated the final model using classification metrics, confusion matrix and ROC-AUC.
+- Implemented validation tests and exported evaluation results.
+
+**Dataset Summary:**
+
+| Metric | Value |
+|---|---:|
+| Total Records | 569 |
+| Input Features | 30 |
+| Training Records | 455 |
+| Testing Records | 114 |
+| Selected Split | 80:20 |
+| Cross-Validation | 5-Fold StratifiedKFold |
+
+**Key Findings:**
+
+- Stratified splitting approximately preserved class proportions.
+- Cross-validation provided multiple estimates of model performance.
+- Pipeline-based scaling prevented preprocessing data leakage.
+- The independent testing dataset was reserved for final model evaluation.
+
+
+### Day 5 – End-to-End Preprocessing Pipeline
+
+**Dataset:** Titanic
+
+- Performed EDA, missing value analysis and feature engineering.
+- Implemented stratified train-test splitting.
+- Applied SimpleImputer, OneHotEncoder and StandardScaler.
+- Built an automated preprocessing pipeline using ColumnTransformer and Pipeline.
+- Implemented SelectKBest and exported ML-ready datasets.
+- Compared Logistic Regression with and without SMOTE.
+- Applied five-fold cross-validation and evaluated model performance.
+- Saved the reusable pipeline using Joblib and implemented validation tests.
+
+**Dataset Summary:**
+
+| Metric | Value |
+|---|---:|
+| Total Records | 891 |
+| Original Columns | 15 |
+| Training Records | 712 |
+| Testing Records | 179 |
+| Preprocessed Features | 10 |
+| Selected Features | 5 |
+| Feature Reduction | 50% |
+
+**Key Findings:**
+
+- Automated preprocessing reduced repetitive manual operations.
+- Training-only preprocessing prevented data leakage.
+- Feature selection reduced the number of preprocessed features by 50%.
+- The saved pipeline supports predictions on new passenger data.
+
 ## Internship Progress
 
 | Week | Day | Topic | Status |
@@ -175,6 +239,8 @@ This repository documents my daily learning, practical implementations and progr
 | 2 | 1 | Feature Engineering & Encoding | Practical work completed |
 | 2 | 2 | Feature Scaling & Selection | Completed |
 | 2 | 3 | Handling Imbalanced Data — SMOTE | Completed |
+| 2 | 4 | Train/Test Split & Cross-Validation | Completed |
+| 2 | 5 | End-to-End Preprocessing Pipeline | Completed |
 
 ## Dependency Installation
 
